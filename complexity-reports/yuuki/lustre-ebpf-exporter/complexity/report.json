@@ -1,9 +1,9 @@
 {
   "repository": "yuuki/lustre-ebpf-exporter/complexity",
   "ref": "refs/heads/main",
-  "commit": "6295a3f47bc069410d067554cf74ab08f966fba4",
+  "commit": "575ab107c3ceea9faa7b80b76d26d434f0b51a6f",
   "base_ref": "refs/heads/main",
-  "timestamp": "2026-12-28T13:42:29.405554315Z",
+  "timestamp": "2026-12-29T02:39:25.970022175Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
