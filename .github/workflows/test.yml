@@ -82,7 +82,7 @@ jobs:
         run: make generate-go-exporter GOOS=linux GOARCH=amd64
 
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9.3.0
+        uses: golangci/golangci-lint-action@v10.0.0
         with:
           version: v2.15.0 # GOLANGCI_LINT_VERSION in the Makefile
 
